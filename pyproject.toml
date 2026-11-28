@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-skill-bedtime-stories-example"
+version = "0.1.0"
+description = "Say “tell me a story from Luna” – or “read the snail who wanted to fly” – and Emkay reads it, a sentence at a time. “Pause” and “continue” work too."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "emkay-voice"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "skill", "emkay", "emkay-blocks"]
+dependencies = [
+    "ovos-workshop>=0.0.15,<10.0.0",
+]
+
+# how OpenVoiceOS finds the skill: "<skill id>" = "<package>:<class>"
+[project.entry-points."opm.skill"]
+"ovos-skill-bedtime-stories-example.emkay-voice" = "ovos_skill_bedtime_stories_example:BedtimeStoriesSkill"
+
+[tool.setuptools]
+packages = ["ovos_skill_bedtime_stories_example"]
+
+[tool.setuptools.package-data]
+ovos_skill_bedtime_stories_example = ["locale/**/*"]

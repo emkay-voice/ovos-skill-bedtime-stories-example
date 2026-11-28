@@ -1,0 +1,126 @@
+{
+ "emkayBlocks": 1,
+ "title": "Bedtime stories",
+ "author": "emkay-voice",
+ "description": "Say “tell me a story from Luna” – or “read the snail who wanted to fly” – and Emkay reads it, a sentence at a time. “Pause” and “continue” work too.",
+ "langs": [
+  "en-US",
+  "da-DK",
+  "de-DE",
+  "nl-NL",
+  "fr-FR",
+  "es-ES",
+  "it-IT",
+  "pt-BR",
+  "pt-PT",
+  "ca-ES",
+  "gl-ES",
+  "eu-ES"
+ ],
+ "myBlocks": [],
+ "skillId": "ovos-skill-bedtime-stories-example.emkay-voice",
+ "workspace": {
+  "blocks": {
+   "languageVersion": 0,
+   "blocks": [
+    {
+     "type": "emkay_read",
+     "id": "eM_z2}GuDL=#z*uXI_4u",
+     "x": 30,
+     "y": 30,
+     "data": "{\"en-US\": \"Luna, Luna's stories\", \"da-DK\": \"Luna, Lunas historier\", \"de-DE\": \"Luna, Lunas Geschichten\", \"nl-NL\": \"Luna, de verhalen van Luna\", \"fr-FR\": \"Luna, les histoires de Luna\", \"es-ES\": \"Luna, las historias de Luna\", \"it-IT\": \"Luna, le storie di Luna\", \"pt-BR\": \"Luna, as histórias da Luna\", \"pt-PT\": \"Luna, as histórias da Luna\", \"ca-ES\": \"Luna, les històries de la Luna\", \"gl-ES\": \"Luna, as historias de Luna\", \"eu-ES\": \"Luna, Lunaren istorioak\"}",
+     "fields": {
+      "TEXT": "Luna, Luna's stories",
+      "KIND": "story"
+     },
+     "inputs": {
+      "TEXTS": {
+       "block": {
+        "type": "emkay_read_text",
+        "id": "S!Hdk/(D%I5BJMgDYQT^",
+        "data": "{\"en-US\": \"The moon who could not sleep\", \"da-DK\": \"Månen der ikke kunne sove\", \"de-DE\": \"Der Mond, der nicht schlafen konnte\", \"nl-NL\": \"De maan die niet kon slapen\", \"fr-FR\": \"La lune qui ne pouvait pas dormir\", \"es-ES\": \"La luna que no podía dormir\", \"it-IT\": \"La luna che non riusciva a dormire\", \"pt-BR\": \"A lua que não conseguia dormir\", \"pt-PT\": \"A lua que não conseguia dormir\", \"ca-ES\": \"La lluna que no podia dormir\", \"gl-ES\": \"A lúa que non podía durmir\", \"eu-ES\": \"Lo egin ezin zuen ilargia\"}",
+        "fields": {
+         "TEXT": "The moon who could not sleep"
+        },
+        "inputs": {
+         "PARAGRAPHS": {
+          "block": {
+           "type": "emkay_paragraph",
+           "id": "^,_inrs^Vj-A8gY)80e/",
+           "data": "{\"en-US\": \"Once upon a time there was a little moon who could not sleep. Every night it lay awake and looked down at the quiet houses.\", \"da-DK\": \"Der var engang en lille måne, der ikke kunne sove. Hver nat lå den vågen og kiggede ned på de stille huse.\", \"de-DE\": \"Es war einmal ein kleiner Mond, der nicht schlafen konnte. Jede Nacht lag er wach und schaute auf die stillen Häuser hinunter.\", \"nl-NL\": \"Er was eens een kleine maan die niet kon slapen. Elke nacht lag hij wakker en keek hij neer op de stille huizen.\", \"fr-FR\": \"Il était une fois une petite lune qui ne pouvait pas dormir. Chaque nuit, elle restait éveillée et regardait les maisons tranquilles.\", \"es-ES\": \"Érase una vez una lunita que no podía dormir. Cada noche se quedaba despierta mirando las casas tranquilas.\", \"it-IT\": \"C'era una volta una piccola luna che non riusciva a dormire. Ogni notte restava sveglia a guardare le case silenziose.\", \"pt-BR\": \"Era uma vez uma pequena lua que não conseguia dormir. Toda noite ela ficava acordada olhando as casas quietinhas.\", \"pt-PT\": \"Era uma vez uma pequena lua que não conseguia dormir. Todas as noites ficava acordada a olhar para as casas sossegadas.\", \"ca-ES\": \"Hi havia una vegada una lluna petita que no podia dormir. Cada nit es quedava desperta mirant les cases tranquil·les.\", \"gl-ES\": \"Había unha vez unha lúa pequena que non podía durmir. Cada noite quedaba esperta mirando as casas tranquilas.\", \"eu-ES\": \"Bazen behin lo egin ezin zuen ilargi txiki bat. Gauero esna geratzen zen, etxe isilei begira.\"}",
+           "fields": {
+            "TEXT": "Once upon a time there was a little moon who could not sleep. Every night it lay awake and looked down at the quiet houses."
+           },
+           "next": {
+            "block": {
+             "type": "emkay_paragraph",
+             "id": "9tg~=0e;E4|CYtqN$f}@",
+             "data": "{\"en-US\": \"One night Luna the owl flew up to it. Count the lights going out in the windows, she said. One, two, three.\", \"da-DK\": \"En nat fløj uglen Luna op til den. Tæl lysene, der slukker i vinduerne, sagde hun. Et, to, tre.\", \"de-DE\": \"Eines Nachts flog die Eule Luna zu ihm hinauf. Zähl die Lichter, die in den Fenstern ausgehen, sagte sie. Eins, zwei, drei.\", \"nl-NL\": \"Op een nacht vloog uil Luna naar hem toe. Tel de lichtjes die in de ramen uitgaan, zei ze. Een, twee, drie.\", \"fr-FR\": \"Une nuit, la chouette Luna monta jusqu'à elle. Compte les lumières qui s'éteignent aux fenêtres, dit-elle. Une, deux, trois.\", \"es-ES\": \"Una noche, la lechuza Luna voló hasta ella. Cuenta las luces que se apagan en las ventanas, le dijo. Una, dos, tres.\", \"it-IT\": \"Una notte la civetta Luna volò fino a lei. Conta le luci che si spengono alle finestre, le disse. Una, due, tre.\", \"pt-BR\": \"Uma noite, a coruja Luna voou até ela. Conte as luzes que se apagam nas janelas, disse ela. Uma, duas, três.\", \"pt-PT\": \"Uma noite, a coruja Luna voou até ela. Conta as luzes que se apagam nas janelas, disse ela. Uma, duas, três.\", \"ca-ES\": \"Una nit, l'òliba Luna va volar fins a ella. Compta els llums que s'apaguen a les finestres, li va dir. Un, dos, tres.\", \"gl-ES\": \"Unha noite, a curuxa Luna voou ata ela. Conta as luces que se apagan nas fiestras, díxolle. Unha, dúas, tres.\", \"eu-ES\": \"Gau batean, Luna hontza haraino hegan joan zitzaion. Zenbatu leihoetan itzaltzen diren argiak, esan zion. Bat, bi, hiru.\"}",
+             "fields": {
+              "TEXT": "One night Luna the owl flew up to it. Count the lights going out in the windows, she said. One, two, three."
+             },
+             "next": {
+              "block": {
+               "type": "emkay_paragraph",
+               "id": "R9_=g=on$vLvIL2E@${+",
+               "data": "{\"en-US\": \"The little moon counted and counted, and when the last light went out, it yawned, closed its eyes and slept until morning. Good night.\", \"da-DK\": \"Den lille måne talte og talte, og da det sidste lys slukkede, gabte den, lukkede øjnene og sov til om morgenen. Godnat.\", \"de-DE\": \"Der kleine Mond zählte und zählte, und als das letzte Licht ausging, gähnte er, schloss die Augen und schlief bis zum Morgen. Gute Nacht.\", \"nl-NL\": \"De kleine maan telde en telde, en toen het laatste lichtje uitging, gaapte hij, deed zijn ogen dicht en sliep tot de ochtend. Welterusten.\", \"fr-FR\": \"La petite lune compta et compta, et quand la dernière lumière s'éteignit, elle bâilla, ferma les yeux et dormit jusqu'au matin. Bonne nuit.\", \"es-ES\": \"La lunita contó y contó, y cuando se apagó la última luz, bostezó, cerró los ojos y durmió hasta la mañana. Buenas noches.\", \"it-IT\": \"La piccola luna contò e contò, e quando si spense l'ultima luce sbadigliò, chiuse gli occhi e dormì fino al mattino. Buonanotte.\", \"pt-BR\": \"A pequena lua contou e contou, e quando a última luz se apagou, ela bocejou, fechou os olhos e dormiu até de manhã. Boa noite.\", \"pt-PT\": \"A pequena lua contou e contou, e quando a última luz se apagou, bocejou, fechou os olhos e dormiu até de manhã. Boa noite.\", \"ca-ES\": \"La lluna petita va comptar i comptar, i quan es va apagar l'últim llum, va badallar, va tancar els ulls i va dormir fins al matí. Bona nit.\", \"gl-ES\": \"A lúa pequena contou e contou, e cando se apagou a última luz, bocexou, pechou os ollos e durmiu ata a mañá. Boas noites.\", \"eu-ES\": \"Ilargi txikiak zenbatu eta zenbatu egin zuen, eta azken argia itzali zenean, aharrausi egin, begiak itxi eta goizera arte lo egin zuen. Gabon.\"}",
+               "fields": {
+                "TEXT": "The little moon counted and counted, and when the last light went out, it yawned, closed its eyes and slept until morning. Good night."
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        },
+        "next": {
+         "block": {
+          "type": "emkay_read_text",
+          "id": "$5H=(qSXGmQL#l2|bf+k",
+          "data": "{\"en-US\": \"The snail who wanted to fly\", \"da-DK\": \"Sneglen der ville flyve\", \"de-DE\": \"Die Schnecke, die fliegen wollte\", \"nl-NL\": \"De slak die wilde vliegen\", \"fr-FR\": \"L'escargot qui voulait voler\", \"es-ES\": \"El caracol que quería volar\", \"it-IT\": \"La lumaca che voleva volare\", \"pt-BR\": \"O caracol que queria voar\", \"pt-PT\": \"O caracol que queria voar\", \"ca-ES\": \"El cargol que volia volar\", \"gl-ES\": \"O caracol que quería voar\", \"eu-ES\": \"Hegan egin nahi zuen barraskiloa\"}",
+          "fields": {
+           "TEXT": "The snail who wanted to fly"
+          },
+          "inputs": {
+           "PARAGRAPHS": {
+            "block": {
+             "type": "emkay_paragraph",
+             "id": "wXZwu8*D8s6gP4$=]/Hf",
+             "data": "{\"en-US\": \"Once upon a time there was a snail who dreamed of flying. Every day it watched the birds and sighed.\", \"da-DK\": \"Der var engang en snegl, der drømte om at flyve. Hver dag kiggede den på fuglene og sukkede.\", \"de-DE\": \"Es war einmal eine Schnecke, die vom Fliegen träumte. Jeden Tag schaute sie den Vögeln zu und seufzte.\", \"nl-NL\": \"Er was eens een slak die ervan droomde te vliegen. Elke dag keek hij naar de vogels en zuchtte.\", \"fr-FR\": \"Il était une fois un escargot qui rêvait de voler. Chaque jour, il regardait les oiseaux et soupirait.\", \"es-ES\": \"Érase una vez un caracol que soñaba con volar. Cada día miraba a los pájaros y suspiraba.\", \"it-IT\": \"C'era una volta una lumaca che sognava di volare. Ogni giorno guardava gli uccelli e sospirava.\", \"pt-BR\": \"Era uma vez um caracol que sonhava em voar. Todo dia ele olhava os passarinhos e suspirava.\", \"pt-PT\": \"Era uma vez um caracol que sonhava voar. Todos os dias olhava para os pássaros e suspirava.\", \"ca-ES\": \"Hi havia una vegada un cargol que somiava volar. Cada dia mirava els ocells i sospirava.\", \"gl-ES\": \"Había unha vez un caracol que soñaba con voar. Cada día miraba os paxaros e suspiraba.\", \"eu-ES\": \"Bazen behin hegan egitearekin amets egiten zuen barraskilo bat. Egunero txoriei begiratzen zien eta hasperen egiten zuen.\"}",
+             "fields": {
+              "TEXT": "Once upon a time there was a snail who dreamed of flying. Every day it watched the birds and sighed."
+             },
+             "next": {
+              "block": {
+               "type": "emkay_paragraph",
+               "id": "AT2Ngy(0FN.3K8GI(m7:",
+               "data": "{\"en-US\": \"One morning Luna the owl landed next to it. Climb onto my back, she said, and away they flew over the garden, the lake and the forest.\", \"da-DK\": \"En morgen landede uglen Luna ved siden af den. Kravl op på min ryg, sagde hun, og så fløj de over haven, søen og skoven.\", \"de-DE\": \"Eines Morgens landete die Eule Luna neben ihr. Kletter auf meinen Rücken, sagte sie, und schon flogen sie über den Garten, den See und den Wald.\", \"nl-NL\": \"Op een ochtend landde uil Luna naast hem. Klim maar op mijn rug, zei ze, en weg vlogen ze over de tuin, het meer en het bos.\", \"fr-FR\": \"Un matin, la chouette Luna se posa à côté de lui. Grimpe sur mon dos, dit-elle, et les voilà partis au-dessus du jardin, du lac et de la forêt.\", \"es-ES\": \"Una mañana, la lechuza Luna se posó a su lado. Súbete a mi espalda, le dijo, y salieron volando sobre el jardín, el lago y el bosque.\", \"it-IT\": \"Una mattina la civetta Luna si posò accanto a lei. Sali sulla mia schiena, le disse, e via volarono sopra il giardino, il lago e il bosco.\", \"pt-BR\": \"Uma manhã, a coruja Luna pousou ao lado dele. Suba nas minhas costas, disse ela, e lá foram voando por cima do jardim, do lago e da floresta.\", \"pt-PT\": \"Uma manhã, a coruja Luna pousou ao lado dele. Sobe para as minhas costas, disse ela, e lá foram a voar por cima do jardim, do lago e da floresta.\", \"ca-ES\": \"Un matí, l'òliba Luna es va posar al seu costat. Puja a la meva esquena, li va dir, i van sortir volant per sobre del jardí, el llac i el bosc.\", \"gl-ES\": \"Unha mañá, a curuxa Luna pousou ao seu carón. Sube ás miñas costas, díxolle, e saíron voando por riba do xardín, do lago e do bosque.\", \"eu-ES\": \"Goiz batean, Luna hontza haren ondoan pausatu zen. Igo nire bizkarrera, esan zion, eta hegan joan ziren lorategiaren, lakuaren eta basoaren gainetik.\"}",
+               "fields": {
+                "TEXT": "One morning Luna the owl landed next to it. Climb onto my back, she said, and away they flew over the garden, the lake and the forest."
+               },
+               "next": {
+                "block": {
+                 "type": "emkay_paragraph",
+                 "id": "Iv,WQQV^m:z5O)q_d@lX",
+                 "data": "{\"en-US\": \"That evening the snail crawled home, slowly and happily. It had flown, and now it knew that slow is a good way to travel too. Good night.\", \"da-DK\": \"Den aften kravlede sneglen hjem, langsomt og glad. Den havde fløjet, og nu vidste den, at langsomt også er en god måde at rejse på. Godnat.\", \"de-DE\": \"An diesem Abend kroch die Schnecke nach Hause, langsam und glücklich. Sie war geflogen, und jetzt wusste sie, dass langsam auch eine gute Art zu reisen ist. Gute Nacht.\", \"nl-NL\": \"Die avond kroop de slak naar huis, langzaam en blij. Hij had gevlogen, en nu wist hij dat langzaam ook een goede manier van reizen is. Welterusten.\", \"fr-FR\": \"Ce soir-là, l'escargot rentra chez lui, lentement et heureux. Il avait volé, et maintenant il savait que lentement, c'est aussi une belle façon de voyager. Bonne nuit.\", \"es-ES\": \"Esa noche el caracol volvió a casa, despacio y feliz. Había volado, y ahora sabía que despacio también es una buena manera de viajar. Buenas noches.\", \"it-IT\": \"Quella sera la lumaca tornò a casa, piano piano e felice. Aveva volato, e ora sapeva che anche piano è un bel modo di viaggiare. Buonanotte.\", \"pt-BR\": \"Naquela noite o caracol voltou para casa, devagar e feliz. Ele tinha voado, e agora sabia que devagar também é um bom jeito de viajar. Boa noite.\", \"pt-PT\": \"Nessa noite o caracol voltou para casa, devagar e feliz. Tinha voado, e agora sabia que devagar também é uma boa maneira de viajar. Boa noite.\", \"ca-ES\": \"Aquell vespre el cargol va tornar a casa, a poc a poc i content. Havia volat, i ara sabia que a poc a poc també és una bona manera de viatjar. Bona nit.\", \"gl-ES\": \"Aquela noite o caracol volveu á casa, amodiño e feliz. Voara, e agora sabía que amodiño tamén é unha boa maneira de viaxar. Boas noites.\", \"eu-ES\": \"Arratsalde hartan barraskiloa etxera itzuli zen, poliki eta pozik. Hegan egin zuen, eta orain bazekien poliki ere bidaiatzeko modu ona dela. Gabon.\"}",
+                 "fields": {
+                  "TEXT": "That evening the snail crawled home, slowly and happily. It had flown, and now it knew that slow is a good way to travel too. Good night."
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}
