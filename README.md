@@ -16,7 +16,7 @@ the Python – then the blocks no longer match, and that's fine.
 ## Make it yours
 
 - **The icon** – `icon.svg`, in a blue dashed "make it yours" frame, is a
-  stand-in. Put your own drawing there (512 × 512, SVG or PNG; a PNG is then
+  stand-in – choose one under *About the skill* in Emkay Blocks, or put your own drawing there (512 × 512, SVG or PNG; a PNG is then
   `icon.png`, so change the name here and in `skill.json`). The store shows it.
 - **This text** – change `README.md`, or write it in Emkay Blocks under
   *About the skill*. Tell people what the skill does and what to say.
