@@ -16,7 +16,7 @@ dependencies = [
 ]
 
 [project.urls]
-Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-bedtime-stories-example/main/icon.png"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-bedtime-stories-example/main/icon.svg"
 
 # how OpenVoiceOS finds the skill: "<skill id>" = "<package>:<class>"
 [project.entry-points."opm.skill"]
