@@ -3,5 +3,6 @@
   "description": "Say “tell me a story from Luna” – or “read the snail who wanted to fly” – and Emkay reads it, a sentence at a time. “Pause” and “continue” work too.",
   "examples": [
     "raconte-moi une histoire de Luna"
-  ]
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-bedtime-stories-example/main/icon.png"
 }

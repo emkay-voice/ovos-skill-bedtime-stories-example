@@ -1,4 +1,4 @@
-# Bedtime stories
+# <img src='icon.png' card_color='#22a7f0' width='50' height='50' style='vertical-align:bottom'/> Bedtime stories
 
 Say “tell me a story from Luna” – or “read the snail who wanted to fly” – and Emkay reads it, a sentence at a time. “Pause” and “continue” work too.
 
@@ -18,3 +18,7 @@ Install: `pip install git+https://github.com/emkay-voice/ovos-skill-bedtime-stor
 One of Emkay Blocks' examples – [open it as blocks](https://blocks.emkay.ai/?example=stories), or start your own from it in
 Emkay Code (*Emkay: New skill…*). This repository is made from the example by Emkay Blocks' CI
 ([emkay-voice/blocks](https://github.com/emkay-voice/blocks/blob/main/examples/stories.json)): change it there.
+
+## License
+
+Apache-2.0
