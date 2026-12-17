@@ -26,4 +26,4 @@ Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-bedtime-stories
 packages = ["ovos_skill_bedtime_stories_example"]
 
 [tool.setuptools.package-data]
-ovos_skill_bedtime_stories_example = ["locale/**/*"]
+ovos_skill_bedtime_stories_example = ["locale/**/*", "media/*", "faces/*", "*.json"]
