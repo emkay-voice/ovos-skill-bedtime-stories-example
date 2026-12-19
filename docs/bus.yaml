@@ -1,0 +1,23 @@
+# The bus messages this skill sends and hears – made by Emkay Blocks from the skill's blocks,
+# read by the Emkay technical manual (emkay.ai/technical-manual).
+# Format: github.com/emkay-voice/design/blob/main/guide/bus.md
+
+emits:
+  "ovos.common_reading.fetch_content.response":
+    when: "the text that was picked, a paragraph at a time"
+  "ovos.common_reading.pong":
+    when: "is anyone there to read? Yes, in the languages we have texts in"
+  "ovos.common_reading.search.response":
+    when: "someone wants something read: our best text, if we have one in their language"
+  "ovos.common_reading.vocabulary":
+    when: "tell the reading pipeline the words for what we have, in each language we have it in"
+
+listens:
+  "ovos.common_reading.fetch_content.{self.skill_id}":
+    does: "the text that was picked, a paragraph at a time"
+  "ovos.common_reading.ping":
+    does: "is anyone there to read? Yes, in the languages we have texts in"
+  "ovos.common_reading.search":
+    does: "someone wants something read: our best text, if we have one in their language"
+  "ovos.common_reading.vocabulary.get":
+    does: "tell the reading pipeline the words for what we have, in each language we have it in"
